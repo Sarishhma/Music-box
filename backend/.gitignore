@@ -1,0 +1,64 @@
+# Dependencies
+node_modules/
+/.pnp
+.pnp.js
+
+# Build output
+/dist
+/dist-ssr
+/build
+/out
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Testing
+/coverage
+
+# Editor-specific
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TypeScript build info
+*.tsbuildinfo
+
+# Local config
+*.local
+
+# Prisma generated client
+node_modules/.prisma
+node_modules/@prisma/client
+
+# If you configure a custom output directory in schema.prisma:
+# src/generated/client
+
+
+# Prisma generated folder inside src
+src/generated/
+
+# Standard Prisma & Node exclusions
+node_modules/
+node_modules/.prisma
+node_modules/@prisma/client

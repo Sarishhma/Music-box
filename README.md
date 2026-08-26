@@ -6,7 +6,7 @@
 
 ## 📖 The Story Behind the Project
 
-While scrolling through LinkedIn one afternoon, I came across a sleek **"1 Baje"** music player build. I loved the core idea of a modern custom audio interface, but I couldn't stop thinking about how to put my own personal spin on it. 
+While scrolling through LinkedIn one afternoon, I came across a sleek **"Baje ko chiya pasal"** music player build. I loved the core idea of a modern custom audio interface, but I couldn't stop thinking about how to put my own personal spin on it. 
 
 Growing up, there was always something deeply comforting and magical about wind-up snow globes—watching tiny snowflakes drift inside a warm, glowing glass dome while a sweet melody played. I wanted to capture that exact feeling in digital form. 
 

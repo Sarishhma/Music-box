@@ -15,7 +15,7 @@ export const PlayingState: React.FC = () => {
         <div className={`w-full mt-6 transition-all duration-1000 ${
           showStoryTitle ? 'opacity-0 translate-y-8 pointer-events-none' : 'opacity-100 translate-y-0'
         }`}>
-          <ControlPanel />
+          {/* <ControlPanel /> */}
         </div>
       </div>
     </div>
